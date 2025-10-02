@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Página de Clase</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            background-color: #f0f8ff;
+        }
+
+        h1, h2 {
+            color: #333;
+        }
+
+        textarea {
+            width: 100%;
+            height: 300px; /* Más espacio para escribir */
+            margin-top: 10px;
+            font-size: 16px;
+            padding: 15px;
+            resize: vertical;
+            border: 2px solid #aaa;
+            border-radius: 5px;
+            box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+            background-color: #fff;
+        }
+
+        .fotos {
+            margin-top: 50px;
+        }
+
+        .fotos img {
+            max-width: 200px;
+            margin: 10px;
+            border: 2px solid #aaa;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Mis Apuntes de Clase 📚</h1>
+    <p>Aquí voy escribiendo lo que vamos viendo en clase. Se guarda automáticamente.</p>
+    <textarea id="apuntes" placeholder="Escribe aquí tus apuntes...">en las primeras fotos podemos ver como hicimos una balanza con un borrador de goma, una regla y modendas. Despues de haber hecho diferentes pesos en la balanza tomamos evidencia y le tuvimos que explicar a la maestra que fue lo que notamos al momento de hacerlo y que cambios se vieron al poner diferentes cantidades de monedas en cada lado.
+
+en el video que se muestra donde salgo quitando la llanta de la moto fue un experimento que la maestra nos dejo de tarea para que vivieramos esa experiencia por primera vez si no lo habiamos hecho antes, principalmente la llanta tenia que ser  de un carro pero como nosotros no pudimos conseguir un auto pues lo hicimos con la moto de nuestro amigo.
+
+aqui en las ultimas dos fotos que se nuestran hicimos un cartel con un nombre para el equipo que en este caso nos pusimos los insanos tun tun tun sahur, en este cartel la maestra nos pidio pegar una foto de nosotros los integrantes del grupo como quisieramos dejabo del nombre del equipo y enseguida de eso pusimos como nos sentimos actualmente con nuestras emociones. despues de eso tambien tuvimos que hacer una cancion que hablara sobre nosotros de como somos en la escuela y eso.
+</textarea>
+
+    <div class="fotos">
+        <h2>Fotos de mis trabajos 🖼️</h2>
+        <p>Aquí puedes agregar fotos de tus trabajos:</p>
+<img src="C:\Users\hecto\OneDrive\Imágenes\Álbum de cámara\Imagen de WhatsApp 2025-09-22 a las 15.48.05_508a3985.jpg">
+<img src="C:\Users\hecto\OneDrive\Imágenes\Álbum de cámara\Imagen de WhatsApp 2025-09-22 a las 15.48.05_6a4ccd1a.jpg">
+<img src="C:\Users\hecto\OneDrive\Imágenes\Álbum de cámara\Imagen de WhatsApp 2025-09-22 a las 15.48.05_1150d97c.jpg">
+<video width="640" height="360" controls>
+  <source src="C:\Users\hecto\OneDrive\Imágenes\Álbum de cámara\Video de WhatsApp 2025-09-22 a las 15.47.48_91b3bc83.mp4">
+  Tu navegador no soporta la etiqueta de video.
+</video>
+<img src="C:\Users\hecto\OneDrive\Imágenes\Álbum de cámara\Imagen de WhatsApp 2025-09-23 a las 16.10.15_3c472234.jpg">
+<img src="C:\Users\hecto\OneDrive\Imágenes\Álbum de cámara\Imagen de WhatsApp 2025-09-23 a las 16.10.15_4c7a5975.jpg">
+
+
+         </div>
+
+    <script>
+        const textarea = document.getElementById('apuntes');
+
+        // Cargar apuntes guardados al cargar la página
+        window.onload = () => {
+            const guardado = localStorage.getItem('apuntesClase');
+            if (guardado) {
+                textarea.value = guardado;
+            }
+        };
+
+        // Guardar automáticamente cada vez que se escribe
+        textarea.addEventListener('input', () => {
+            localStorage.setItem('apuntesClase', textarea.value);
+        });
+    </script>
+
+</body>
+</html>
